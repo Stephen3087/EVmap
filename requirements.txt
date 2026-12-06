@@ -1,0 +1,15 @@
+anndata
+h5py
+jupyter
+leidenalg
+matplotlib
+numpy
+opencv-python
+openpyxl
+pandas
+scanpy
+scikit-image
+scikit-learn
+scipy
+seaborn
+squidpy
