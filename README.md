@@ -34,26 +34,13 @@ For the R scripts, install the packages loaded at the beginning of each script.
 ### Spatial sEV decoding
 
 ```bash
-cd Decoding
-python EVmap_decoding.py plot_heatmap \
-  -in sample_R1.fastq.gz \
-  -z z_2 \
-  -ab IgG \
-  -xy EVmap_XY_barcode.txt \
-  -s IgG_z2.pdf
+python EVmap_pipeline.py plot_heatmap -in brain_Z9_E.fastq.gz -l 0 -z z_9 -ab mCD81 -s CD81.pdf -xy XY_barcode.txt -f -json brain_Z9_E.json -bs True
 ```
-
-Add `-f` for one-base mismatch tolerance or `-json example_spots.json` to apply a tissue mask. The JSON file is optional.
-
 For optional saturation-based subsampling:
 
 ```bash
-python EVmap_saturation.py sample_R1.fastq.gz \
-  --target 9 \
-  --initial 30000 \
-  -z z_2 \
-  -ab IgG \
-  -xy EVmap_XY_barcode.txt
+python EVmap_auto_dup_adjuster.py brain_Z9_E.fastq.gz
+python EVmap_split_fastq_by_reads.py brain_Z9_E.fastq.gz 
 ```
 
 ### Integrated ST–sEV analysis
