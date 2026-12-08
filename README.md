@@ -15,7 +15,7 @@ It contains code for spatial sEV decoding, three-dimensional reconstruction of s
 - `Spatial_analysis/EVmap_ST_EV_levels_step3.ipynb`: match EV and ST barcodes and transfer EV annotations.
 - `Spatial_analysis/EVmap_clustering.ipynb`: human OSCC and mouse multi-organ spatial transcriptomic clustering.
 - `Spatial_analysis/EVmap_CARD.R`: CARD deconvolution using a GSE234933-derived single-cell reference.
-- `Spatial_analysis/EVmap_multiorgan_deconvolution.R`: mouse multi-organ CARD template; the kidney version is retained, and input paths can be changed for other organs.
+- `Spatial_analysis/EVmap_multiorgan_deconvolution.R`: mouse multi-organ CARD template.
 - `Spatial_analysis/EVmap_CellChat.R`: region-specific CellChat and APP–CD74 analyses.
 - `3D_reconstruction/`: EV and H&E slice alignment, interpolation, cross-sectional visualization, and plotting; final 3D rendering was performed in ImageJ.
 
