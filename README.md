@@ -19,16 +19,6 @@ It contains code for spatial sEV decoding, three-dimensional reconstruction of s
 - `Spatial_analysis/EVmap_CellChat.R`: region-specific CellChat and APP–CD74 analyses.
 - `3D_reconstruction/`: EV and H&E slice alignment, interpolation, cross-sectional visualization, and plotting; final 3D rendering was performed in ImageJ.
 
-## Installation
-
-Python 3.9 or later is recommended.
-
-```bash
-pip install -r requirements.txt
-```
-
-For the R scripts, install the packages loaded at the beginning of each script.
-
 ## Usage
 
 ### Spatial sEV decoding
@@ -47,7 +37,7 @@ python EVmap_split_fastq_by_reads.py brain_Z9_E.fastq.gz
 
 The spatial-analysis scripts, notebooks, and R scripts retain the original input/output paths, parameter assignments, and analysis settings. Check the existing paths before running them on a local computer. The numbered EV workflow runs from `EVmap_EV_upstream_step1.py` to `EVmap_EV_levels_step2.ipynb` and then `EVmap_ST_EV_levels_step3.ipynb`.
 
-The OSCC single-cell reference is derived from [GSE234933](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234933). Raw sequencing data, patient-derived files, and reference matrices are not included.
+The OSCC single-cell reference is derived from [GSE234933](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234933). 
 
 ### 3D reconstruction
 
@@ -55,6 +45,4 @@ The scripts retain the original input/output paths and processing settings. The 
 
 `EVmap_resize.py` prepares resized PNG stacks, and the remaining scripts generate cross-sectional profiles and the color bar. Import the resulting PNG stacks into ImageJ for final 3D reconstruction and rendering. Interpolated images are synthetic intermediate slices, not additional experimental sections.
 
-## Citation
 
-Please cite the EVmap manuscript. The formal citation will be added after publication.
