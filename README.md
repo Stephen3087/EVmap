@@ -37,8 +37,6 @@ python EVmap_split_fastq_by_reads.py brain_Z9_E.fastq.gz
 
 The spatial-analysis scripts, notebooks, and R scripts retain the original input/output paths, parameter assignments, and analysis settings. Check the existing paths before running them on a local computer. The numbered EV workflow runs from `EVmap_EV_upstream_step1.py` to `EVmap_EV_levels_step2.ipynb` and then `EVmap_ST_EV_levels_step3.ipynb`.
 
-The OSCC single-cell reference is derived from [GSE234933](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE234933). 
-
 ### 3D reconstruction
 
 The scripts retain the original input/output paths and processing settings. The main EV workflow is `EVmap_EV_heatmap.py` → `EVmap_EV_alignment.py` → `EVmap_EV_interpolation.py`. The H&E region workflow is `EVmap_HE_segmentation.py` → `EVmap_HE_region_interpolation.py` → `EVmap_HE_reconstruction.py`; `EVmap_HE_interpolation.py` performs optical-flow interpolation of aligned images.
