@@ -9,7 +9,7 @@ It contains code for spatial sEV decoding, three-dimensional reconstruction of s
 - `Decoding/EVmap_decoding.py`: decode antibody, XYZ-barcode and UMI sequencing reads and generate spatial sEV maps.
 - `Decoding/EVmap_saturation.py`: optional subsampling to approach a target UMI duplication rate.
 - `Decoding/EVmap_subsampling.py`: randomly subsample a gzipped FASTQ file.
-- `Decoding/EVmap_XY_barcode.txt`: X/Y barcode table for the 50 × 50 array.
+- `Decoding/XY_barcode.txt`: X/Y barcode table for the 50 × 50 array.
 - `Spatial_analysis/EVmap_EV_upstream_step1.py`: convert a 50 × 50 EV matrix, tissue image, and alignment JSON into AnnData and Visium-compatible spatial files.
 - `Spatial_analysis/EVmap_EV_levels_step2.ipynb`: transform EV signals and assign EV levels.
 - `Spatial_analysis/EVmap_ST_EV_levels_step3.ipynb`: match EV and ST barcodes and transfer EV annotations.
